@@ -12,12 +12,13 @@ export SCOUT_GITHUB_CLIENT_SECRET='===REPLACE_ME==='
 # should be of the form 'my_azure_team_name.b2clogin.com'
 export REACT_APP_SCOUT_AZURE_AUTHORITIES='===REPLACE_ME==='
 
-# should be of the form 'https://my_azure_team_name.b2clogin.com/my_azure_team_name.onmicrosoft.com/my_B2C_auth_policy_name'
+# should be of the form 'https://my_azure_team_name.b2clogin.com/my_azure_team_name.onmicrosoft.com/B2C_1_auth_policy_name'
 export REACT_APP_SCOUT_AZURE_FULL_AUTHORITY_URL='===REPLACE_ME==='
 
 # should be of the form 'https://my_azure_team_name.onmicrosoft.com/my-api/MyApi.API'
 export REACT_APP_SCOUT_AZURE_B2C_SCOPES='===REPLACE_ME==='
 
+# should be of the form 'B2C_1_auth_policy_name'
 export SCOUT_SERVER_AZURE_B2C_AUTH_POLICY_NAME='===REPLACE_ME==='
 
 # should be of the form 'https://my_azure_team_name.b2clogin.com/my_azure_team_name.onmicrosoft.com/v2.0/.well-known/openid-configuration'
